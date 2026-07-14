@@ -1,0 +1,4 @@
+pandas>=2.0
+plotly>=5.18
+dash>=2.14
+jupyter>=1.0
