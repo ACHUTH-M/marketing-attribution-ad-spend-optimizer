@@ -1,6 +1,6 @@
 # Marketing Attribution & Ad Spend Optimizer
 
-Stakeholder question: are we crediting the right channels for conversions, and should next month’s budget move to a better-performing channel?
+Stakeholder question: are we crediting the right channels for conversions, and should next month's budget move to a better-performing channel?
 
 ![Dashboard screenshot placeholder](dashboard/screenshot_placeholder.png)
 
