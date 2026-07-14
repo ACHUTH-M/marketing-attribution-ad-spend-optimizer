@@ -14,7 +14,7 @@ Marketing teams often judge campaigns using last-click attribution, which gives 
 - Clean timestamps, channel names, cost, conversion flags and revenue values.
 - Build two attribution views:
   - Last-click attribution: all credit goes to the final pre-conversion touchpoint.
-  - Linear multi-touch attribution: conversion and revenue credit are split evenly across a converted user’s touchpoints.
+  - Linear multi-touch attribution: conversion and revenue credit are split evenly across a converted user's touchpoints.
 - Compare channel conversions, attributed revenue, spend and ROAS.
 - Recommend a simple budget reallocation from the lowest-ROAS channel to the highest-ROAS channel.
 
